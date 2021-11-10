@@ -15,10 +15,16 @@ Once you set foot on the site, tap the "Products" dropdown box as seen in the pi
 
 
 ***
+Now select the option "Create a Blog" from the dropdown options.
+
+***
+![](https://github.com/ShreekalaB/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Welcome%202.png)
+
+***
 
 
+***
 
-![](https://github.com/ShreekalaB/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Log%20in%20to%20your%20ac.png)
 
+This will take you to the "Login Page."  Here you have to create your account by 
 
-![](https://github.com/ShreekalaB/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Domainname.png)
