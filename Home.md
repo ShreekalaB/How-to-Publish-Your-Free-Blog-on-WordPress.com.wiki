@@ -21,7 +21,9 @@ Now select the option "Create a Blog" from the dropdown options.
 ![](https://github.com/ShreekalaB/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Welcome%202.png)
 
 ***
+You will be directed to this page as shown below.  Now click "Start your blog"
 
+![](https://github.com/ShreekalaB/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Create%20a%20blog2.png)
 
 ***
 
