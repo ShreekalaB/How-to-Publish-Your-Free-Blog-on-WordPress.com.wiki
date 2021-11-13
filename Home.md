@@ -27,15 +27,20 @@ Now click "Start your blog"
 ![](https://github.com/ShreekalaB/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Create%20a%20blog2.png)
 ***
 
-This will take you to the "Login Page." 
+Tapping the "Start your blog" button will lead you to the "Login Page." 
 
 ![](https://github.com/ShreekalaB/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Login%20page%203.png)
 
 Here you have to provide your email address, a username and choose a password to create your account.
 
-You will require a unique Username otherwise it will flash, "Sorry, that username already exists! Log in or reset your password" message.
+You will require a unique Username that's not in use by any other user.  
 
-Choose a password and you are ready 
+Choose a password.
+
+![](https://github.com/ShreekalaB/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/choose%20a%20domain.png)
+
+***
+
 
 
 
