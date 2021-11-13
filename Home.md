@@ -11,6 +11,7 @@ Once you set foot on the site, tap the "Products" dropdown box as seen in the pi
 ***
 
 
+
 ![](https://github.com/ShreekalaB/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/welcome%201.png)
 
 
