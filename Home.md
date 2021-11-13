@@ -6,15 +6,16 @@
 
 Get started by clicking [Wordpress.com](https://wordpress.com/)
 
+**Tap the option "Products" from the menu.**
 
 ![](https://github.com/ShreekalaB/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Welcome%201.png)
 
-Tap the option "Products" from the drop-down box.
 
+Now select the option "Create a Blog" from the drop-down list of the "Products."
 
-
+![](https://github.com/ShreekalaB/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Welcome%202.png)
 ***
-Now select the option "Create a Blog" from the dropdown options.
+
 
 ***
 
