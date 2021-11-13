@@ -9,6 +9,8 @@ Get started by clicking [Wordpress.com](https://wordpress.com/)
 Once you set foot on the site, tap the option "Products" from the drop-down box.
 
 
+
+
 ***
 Now select the option "Create a Blog" from the dropdown options.
 
