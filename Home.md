@@ -6,10 +6,10 @@
 
 Get started by clicking [Wordpress.com](https://wordpress.com/)
 
-Once you set foot on the site, tap the option "Products" from the drop-down box.
 
+![](https://github.com/ShreekalaB/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Welcome%201.png)
 
-
+Tap the option "Products" from the drop-down box.
 
 
 
