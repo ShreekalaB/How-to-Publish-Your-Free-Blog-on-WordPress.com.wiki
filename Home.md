@@ -8,6 +8,8 @@ Get started by clicking [Wordpress.com](https://wordpress.com/)
 
 **Tap the option "Products" from the menu.**
 
+![](https://github.com/ShreekalaB/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/welcome%20page%201.png)
+
 ![](https://github.com/ShreekalaB/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Welcome%201.png)
 
 
