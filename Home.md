@@ -6,7 +6,7 @@
 
 Get started by clicking [Wordpress.com](https://wordpress.com/)
 
-Once you set foot on the site, tap the "Products" dropdown box as seen in the picture.
+Once you set foot on the site, tap the option "Products" from the drop-down box.
 
 
 ***
